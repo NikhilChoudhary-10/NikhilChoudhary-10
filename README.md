@@ -6,7 +6,7 @@
 - 🛠️ Actively learning, experimenting, and expanding my development skillset.
 
 ### 💻 Core Tech Stack
-- **Languages:** Python
+- **Languages:** Python, C, HTML, CSS, JAVASCRIPT 
 - **Domains:** Data Science, Machine Learning, Computer Science Essentials
 
 ### 📊 GitHub Stats
